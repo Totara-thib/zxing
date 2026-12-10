@@ -2,7 +2,7 @@ name: Plumber
 
 on:
   push:
-    branches: [ master ]
+    branches: [ master, tmp-plumber-run ]
   pull_request:
     branches: [ master ]
 
